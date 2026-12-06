@@ -1,0 +1,12 @@
+{
+  "name": "struo",
+  "version": "0.1.0",
+  "description": "Struo's MCP server for Gemini CLI: query the typed build graph and project memory, then build, test, and run with cached actions across Cargo, Swift, Xcode, Mix, and scripts.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "struo": {
+      "command": "struo",
+      "args": ["mcp", "--allow-run"]
+    }
+  }
+}
